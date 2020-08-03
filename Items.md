@@ -1,16 +1,16 @@
 # Armor
 * ![](https://imgur.com/lqsjrEl.png) [Obsidian Armor](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Obsidian-Alloy#armor)
-* ![](https://imgur.com/fkNAVhc.png) Emerald Armor
-* ![](https://i.imgur.com/FIASOCe.png) Steel Armor
-* ![](https://imgur.com/L2WgzrY.png) Ruby Armor
-* ![](https://imgur.com/AkmK2TW.png) Sapphire Armor
+* ![](https://imgur.com/fkNAVhc.png) [Emerald Armor](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Emerald#armor)
+* ![](https://i.imgur.com/FIASOCe.png) [Steel Armor](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Steel#armor)
+* ![](https://imgur.com/L2WgzrY.png) [Ruby Armor](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Ruby#armor)
+* ![](https://imgur.com/AkmK2TW.png) [Sapphire Armor](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Sapphire#armor)
 
 # Tools
-* ![](https://imgur.com/AMgEAK6.png) Obsidian Tools
-* ![](https://imgur.com/VOIDvct.png) Emerald Tools
-* ![](https://imgur.com/SKtB5On.png) Steel Tools
-* ![](https://imgur.com/LFg0gmU.png) Ruby Tools
-* ![](https://imgur.com/T5i5QEg.png) Sapphire Tools
+* ![](https://imgur.com/AMgEAK6.png) [Obsidian Tools](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Obsidian-Alloy#tools)
+* ![](https://imgur.com/VOIDvct.png) [Emerald Tools](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Emerald#tools)
+* ![](https://imgur.com/SKtB5On.png) [Steel Tools](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Steel#tools)
+* ![](https://imgur.com/LFg0gmU.png) [Ruby Tools](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Ruby#tools)
+* ![](https://imgur.com/T5i5QEg.png) [Sapphire Tools](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Sapphire#tools)
 
 # Resources
 * ![](https://imgur.com/OAXvErB.png) Obsidian Alloy
