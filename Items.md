@@ -1,23 +1,23 @@
 # Armor
-* Obsidian Armor
-* Emerald Armor
-* ![Steel Armor](https://i.imgur.com/FIASOCe.png) Steel Armor
-* Ruby Armor
-* Sapphire Armor
+* ![](https://imgur.com/lqsjrEl.png) Obsidian Armor
+* ![](https://imgur.com/fkNAVhc.png) Emerald Armor
+* ![](https://i.imgur.com/FIASOCe.png) Steel Armor
+* ![](https://imgur.com/L2WgzrY.png) Ruby Armor
+* ![](https://imgur.com/AkmK2TW.png) Sapphire Armor
 
 # Tools
-* Obsidian Tools
-* Emerald Tools
-* Steel Tools
-* Ruby Tools
-* Sapphire Tools
+* ![](https://imgur.com/AMgEAK6.png) Obsidian Tools
+* ![](https://imgur.com/VOIDvct.png) Emerald Tools
+* ![](https://imgur.com/SKtB5On.png) Steel Tools
+* ![](https://imgur.com/LFg0gmU.png) Ruby Tools
+* ![](https://imgur.com/T5i5QEg.png) Sapphire Tools
 
 # Resources
-* Obsidian Alloy
-* Steel
-* Ruby
-* Sapphire
+* ![](https://imgur.com/OAXvErB.png) Obsidian Alloy
+* ![](https://imgur.com/3SyyCZp.png) Steel
+* ![](https://imgur.com/ZcAEV0L.png) Ruby
+* ![](https://imgur.com/7e0TieX.png) Sapphire
 
 # Food
-* Beef Stew
-* Berry Juice
+* ![](https://imgur.com/URCSaWj.png) Beef Stew
+* ![](https://imgur.com/Zd2sACi.png) Berry Juice
