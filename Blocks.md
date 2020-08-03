@@ -20,7 +20,7 @@
 
 
 # Blocks
-* ![](https://i.imgur.com/0eLQkka.png) Obsidian Alloy Block
-* ![](https://i.imgur.com/BwuNO54.png) Steel Block
-* ![](https://i.imgur.com/DjNB7RZ.png) Ruby Block
-* ![](https://i.imgur.com/1rTdWxe.png) Sapphire Block
+* ![](https://i.imgur.com/0eLQkka.png) [Obsidian Alloy Block](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Obsidian-Alloy#obsidian-alloy-block)
+* ![](https://i.imgur.com/BwuNO54.png) [Steel Block](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Steel#steel-block)
+* ![](https://i.imgur.com/DjNB7RZ.png) [Ruby Block](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Ruby#ruby-block)
+* ![](https://i.imgur.com/1rTdWxe.png) [Sapphire Block](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Sapphire#sapphire-block)
