@@ -1,5 +1,5 @@
 # Armor
-* ![](https://imgur.com/lqsjrEl.png) Obsidian Armor
+* ![](https://imgur.com/lqsjrEl.png) [Obsidian Armor](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Obsidian-Alloy#armor)
 * ![](https://imgur.com/fkNAVhc.png) Emerald Armor
 * ![](https://i.imgur.com/FIASOCe.png) Steel Armor
 * ![](https://imgur.com/L2WgzrY.png) Ruby Armor
