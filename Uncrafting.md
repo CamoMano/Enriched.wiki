@@ -1,22 +1,22 @@
 # Uncrafting Recipes
 
 ### Wool
-* Result: 4 String
+![](https://i.imgur.com/NlJPVO9.png)
 
 ### Cobweb
-* Result: 5 String
+![](https://i.imgur.com/hEGh7L6.png)
 
 ### Magma Block
-* Result: 4 Magma Crean
+![](https://i.imgur.com/9iuGZ9Z.png)
 
 ### Bricks
-* Result: 4 Brick
+![](https://i.imgur.com/BhZt8qM.png)
 
 ### Nether Bricks
-* Result: 4 Nether Brick
+![](https://i.imgur.com/wI0BBY1.png)
 
 ### Nether Wart Block
-* Result: 9 Nether Wart
+![](https://i.imgur.com/BIj3Z5o.png)
 
 ### Honeycomb Block
-* Result: 4 Honeycomb
+![](https://i.imgur.com/pMTGspG.png)
