@@ -44,7 +44,7 @@ Sapphire Ore is a rare ore found in The Overworld on layers 0-32. Sapphire Ore i
 * Durability: 650
 
 ### Sapphire Hoe
-* Damage: 5
+* Damage: 1
 * Speed: 4
 * Durability: 650
 
