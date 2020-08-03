@@ -1,7 +1,7 @@
 # Armor
 * Obsidian Armor
 * Emerald Armor
-* Steel Armor
+* ![](https://imgur.com/FIASOCe)Steel Armor
 * Ruby Armor
 * Sapphire Armor
 
@@ -17,3 +17,7 @@
 * Steel
 * Ruby
 * Sapphire
+
+# Food
+* Beef Stew
+* Berry Juice
