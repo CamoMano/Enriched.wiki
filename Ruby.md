@@ -3,50 +3,50 @@ Ruby Ore is a rare ore found in The Overworld on layers 0-32. Ruby Ore is signif
 
 # Armor
 ### Ruby Helmet
-* Armor Rating: 
-* Armor toughness:
-* Durability:
+* Armor Rating: 2
+* Armor toughness: 0
+* Durability: 198
 
 ### Ruby Chestplate
-* Armor Rating: 
-* Armor toughness:
-* Durability:
+* Armor Rating: 5
+* Armor toughness: 0
+* Durability: 288
 
 ### Ruby Leggings
-* Armor Rating: 
-* Armor toughness:
-* Durability:
+* Armor Rating: 5
+* Armor toughness: 0
+* Durability: 270
 
 ### Ruby Boots
-* Armor Rating: 
-* Armor toughness:
-* Durability:
+* Armor Rating: 2
+* Armor toughness: 0
+* Durability: 234
 
 # Tools
 ### Ruby Sword
-* Damage:
-* Speed:
-* Durability:
+* Damage: 6
+* Speed: 1.6
+* Durability: 650
 
 ### Ruby Pickaxe
-* Damage:
-* Speed:
-* Durability:
+* Damage: 4
+* Speed: 1.2
+* Durability: 650
 
 ### Ruby Axe
-* Damage:
-* Speed:
-* Durability:
+* Damage: 8
+* Speed: 1
+* Durability: 650
 
 ### Ruby Shovel
-* Damage:
-* Speed:
-* Durability:
+* Damage: 4
+* Speed: 1
+* Durability: 650
 
 ### Ruby Hoe
-* Damage:
-* Speed:
-* Durability:
+* Damage: 5
+* Speed: 4
+* Durability: 650
 
 # Items
 ### Ruby
