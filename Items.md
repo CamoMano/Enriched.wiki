@@ -13,10 +13,10 @@
 * ![](https://imgur.com/T5i5QEg.png) [Sapphire Tools](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Sapphire#tools)
 
 # Resources
-* ![](https://imgur.com/OAXvErB.png) Obsidian Alloy
-* ![](https://imgur.com/3SyyCZp.png) Steel
-* ![](https://imgur.com/ZcAEV0L.png) Ruby
-* ![](https://imgur.com/7e0TieX.png) Sapphire
+* ![](https://imgur.com/OAXvErB.png) [Obsidian](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Obsidian-Alloy#items)
+* ![](https://imgur.com/3SyyCZp.png) [Steel](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Steel#items)
+* ![](https://imgur.com/ZcAEV0L.png) [Ruby](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Ruby#items)
+* ![](https://imgur.com/7e0TieX.png) [Sapphire](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Sapphire#items)
 
 # Food
 * ![](https://imgur.com/URCSaWj.png) Beef Stew
