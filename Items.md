@@ -6,7 +6,14 @@
 * Sapphire Armor
 
 # Tools
+* Obsidian Tools
+* Emerald Tools
+* Steel Tools
+* Ruby Tools
+* Sapphire Tools
 
 # Resources
-
-# Items
+* Obsidian Alloy
+* Steel
+* Ruby
+* Sapphire
