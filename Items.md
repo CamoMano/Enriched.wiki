@@ -19,5 +19,5 @@
 * ![](https://imgur.com/7e0TieX.png) [Sapphire](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Sapphire#items)
 
 # Food
-* ![](https://imgur.com/URCSaWj.png) Beef Stew
-* ![](https://imgur.com/Zd2sACi.png) Berry Juice
+* ![](https://imgur.com/URCSaWj.png) [Beef Stew](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Food#beef-stew)
+* ![](https://imgur.com/Zd2sACi.png) [Berry Juice](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Food#berry-juice)
