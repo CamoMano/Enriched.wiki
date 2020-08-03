@@ -7,4 +7,4 @@
 
 # Biomes
 * ![](https://i.imgur.com/juPAD9J.png) Redwood Forest
-* ![](https://gamepedia.cursecdn.com/minecraft_gamepedia/thumb/b/b9/Oak_Sapling_JE5_BE2.png/32px-Oak_Sapling_JE5_BE2.png) Diverse Forest
+* ![](https://i.imgur.com/ol3n6Ss.png) Diverse Forest
