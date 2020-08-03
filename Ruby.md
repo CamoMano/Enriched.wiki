@@ -2,53 +2,53 @@
 Ruby Ore is a rare ore found in The Overworld on layers 0-32. Ruby Ore is significantly more common in Desert biomes.
 
 # Armor
-### Obsidian Helmet
+### Ruby Helmet
 * Armor Rating: 
 * Armor toughness:
 * Durability:
 
-### Obsidian Chestplate
+### Ruby Chestplate
 * Armor Rating: 
 * Armor toughness:
 * Durability:
 
-### Obsidian Leggings
+### Ruby Leggings
 * Armor Rating: 
 * Armor toughness:
 * Durability:
 
-### Obsidian Boots
+### Ruby Boots
 * Armor Rating: 
 * Armor toughness:
 * Durability:
 
 # Tools
-### Obsidian Sword
+### Ruby Sword
 * Damage:
 * Speed:
 * Durability:
 
-### Obsidian Pickaxe
+### Ruby Pickaxe
 * Damage:
 * Speed:
 * Durability:
 
-### Obsidian Axe
+### Ruby Axe
 * Damage:
 * Speed:
 * Durability:
 
-### Obsidian Shovel
+### Ruby Shovel
 * Damage:
 * Speed:
 * Durability:
 
-### Obsidian Hoe
+### Ruby Hoe
 * Damage:
 * Speed:
 * Durability:
 
 # Items
-### Obsidian Alloy Ingot
+### Ruby
 
-### Obsidian Alloy Block
+### Ruby Block
