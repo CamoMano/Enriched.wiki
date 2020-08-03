@@ -1,27 +1,26 @@
 # Stone
-* Dark Granite
+
+### ![](https://i.imgur.com/AYzdvIq.png) Dark Granite
 * Dark Granite Slab
 * Dark Granite Stairs
 * Dark Granite Wall
-* Polished Dark Granite
+
+### ![](https://i.imgur.com/3ftQE0h.png) Polished Dark Granite
 * Polished Dark Granite Slab
 * Polished Dark Granite Stairs
-* Marble
+
+### ![](https://i.imgur.com/iCFsiPj.png) Marble
 * Marble Slab
 * Marble Stairs
 * Marble Wall
-* Polished Marble
+
+### ![](https://i.imgur.com/vJ0bJkZ.png) Polished Marble
 * Polished Marble Slab
 * Polished Marble Stairs
 
 
 # Blocks
-* Obsidian Alloy Block
-* Steel Block
-* Ruby Block
-* Sapphire Block
-
-
-# Ore
-* Ruby Ore
-* Sapphire Ore
+* ![](https://i.imgur.com/0eLQkka.png) Obsidian Alloy Block
+* ![](https://i.imgur.com/BwuNO54.png) Steel Block
+* ![](https://i.imgur.com/DjNB7RZ.png) Ruby Block
+* ![](https://i.imgur.com/1rTdWxe.png) Sapphire Block
