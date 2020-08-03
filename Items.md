@@ -1,7 +1,7 @@
 # Armor
 * Obsidian Armor
 * Emerald Armor
-* ![](https://imgur.com/FIASOCe)Steel Armor
+* ![](https://imgur.com/FIASOCe.png)Steel Armor
 * Ruby Armor
 * Sapphire Armor
 
