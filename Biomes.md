@@ -11,6 +11,19 @@ The Diverse Forest biome generates similarly to regular forests but they are muc
 
 # Desert Mountains
 The Desert Mountains biome generates like deserts but there are mountains. 
+![](https://i.imgur.com/nkP0P2x.png)
+![](https://i.imgur.com/j8znbih.png)
 
 # Frozen Desert
-The Frozen Desert generates like normal deserts but is covered in snow.
+The Frozen Desert generates like normal deserts but is covered in snow and lacks vegetation.
+![](https://i.imgur.com/QyFiLQb.png)
+
+# Extreme Mountains
+The Extreme Mountains biome generates with similar features to mountains but is much larger.
+![](https://i.imgur.com/h0AUNac.png)
+![](https://i.imgur.com/Hy14w0S.png)
+
+# Extreme Mountains
+The Extreme Jungle biome generates with similar features to the Modified Jungle but has much rougher and mountainous terrain.
+![](https://i.imgur.com/yNE5wUd.png)
+![](https://i.imgur.com/6xOrx9f.png)
