@@ -8,3 +8,5 @@
 # Biomes
 * ![](https://i.imgur.com/juPAD9J.png) [Redwood Forest](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Biomes#redwood-forest)
 * ![](https://i.imgur.com/ol3n6Ss.png) [Diverse Forest](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Biomes#diverse-forest)
+* ![](https://i.imgur.com/pbsGGkt.png) [Desert Mountains](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Biomes#desert-mountains)
+* ![](https://i.imgur.com/pbsGGkt.png) [Extreme Mountains](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Biomes#extreme-mountains)
