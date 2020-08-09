@@ -10,7 +10,7 @@ The Diverse Forest biome generates similarly to regular forests but they are muc
 ![](https://i.imgur.com/m3RVAJI.png)
 
 # Desert Mountains
-The Desert Mountains biome generates like deserts but there are mountains. 
+The Desert Mountains biome generates like deserts but with mountainous terrain.
 ![](https://i.imgur.com/nkP0P2x.png)
 ![](https://i.imgur.com/j8znbih.png)
 
@@ -23,7 +23,7 @@ The Extreme Mountains biome generates with similar features to mountains but is 
 ![](https://i.imgur.com/h0AUNac.png)
 ![](https://i.imgur.com/Hy14w0S.png)
 
-# Extreme Mountains
-The Extreme Jungle biome generates with similar features to the Modified Jungle but has much rougher and mountainous terrain.
+# Extreme Jungle
+The Extreme Jungle biome generates with similar features to the Modified Jungle but with much rougher and mountainous terrain.
 ![](https://i.imgur.com/yNE5wUd.png)
 ![](https://i.imgur.com/6xOrx9f.png)
