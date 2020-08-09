@@ -10,3 +10,5 @@
 * ![](https://i.imgur.com/ol3n6Ss.png) [Diverse Forest](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Biomes#diverse-forest)
 * ![](https://i.imgur.com/pbsGGkt.png) [Desert Mountains](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Biomes#desert-mountains)
 * ![](https://i.imgur.com/pbsGGkt.png) [Extreme Mountains](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Biomes#extreme-mountains)
+* ![](https://i.imgur.com/pbsGGkt.png) [Extreme Jungle](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Biomes#extreme-jungle)
+* ![](https://i.imgur.com/pbsGGkt.png) [Frozen Desert](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Biomes#frozen-desert)
