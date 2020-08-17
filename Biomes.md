@@ -29,6 +29,6 @@ The Extreme Jungle biome generates with similar features to the Modified Jungle 
 ![](https://i.imgur.com/6xOrx9f.png)
 
 # Monolith
-The Monolith biome is  an optional biome that is disabled by default. This biome is inspired by the [https://minecraft.gamepedia.com/Java_Edition_removed_features#Monoliths](Monlith bug) which was patched in the early stages of the game.
+The Monolith biome is  an optional biome that is disabled by default. This biome is inspired by the [Monolith Bug](https://minecraft.gamepedia.com/Java_Edition_removed_features#Monoliths) which was patched in the early stages of the game.
 ![]()
 ![]()
