@@ -1,7 +1,7 @@
 # Redwood Forest
 The Redwood Forest biome is a rough but mostly flat biome covered in redwood and spruce trees. This is the only biome where redwood trees generate.
-![](https://i.imgur.com/DlbGvKz.png)
-![](https://i.imgur.com/ssj6gD2.png)
+![](https://i.imgur.com/Ra1tfSK.png)
+![](https://i.imgur.com/bIdJgno.png)
 
 
 # Diverse Forest
