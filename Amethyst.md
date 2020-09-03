@@ -2,6 +2,7 @@
 Amethyst Ore is a rare ore found in The Overworld on layers 0-32. Amethyst Ore is significantly more common in Jungle biomes.
 
 # Armor
+Enchantability: 20
 ### Amethyst Helmet
 ![](https://i.imgur.com/54QGeqz.png)
 * Armor Rating: 2
