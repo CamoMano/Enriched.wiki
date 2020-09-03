@@ -2,6 +2,7 @@
 Sapphire Ore is a rare ore found in The Overworld on layers 0-32. Sapphire Ore is significantly more common in Icy biomes.
 
 # Armor
+Enchantability: 20
 ### Sapphire Helmet
 ![](https://i.imgur.com/rtnloou.png)
 * Armor Rating: 2
@@ -27,6 +28,7 @@ Sapphire Ore is a rare ore found in The Overworld on layers 0-32. Sapphire Ore i
 * Durability: 234
 
 # Tools
+Enchantability: 20
 ### Sapphire Sword
 ![](https://i.imgur.com/L8UZbOy.png)
 * Damage: 6
