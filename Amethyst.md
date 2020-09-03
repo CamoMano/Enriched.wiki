@@ -28,6 +28,7 @@ Enchantability: 20
 * Durability: 234
 
 # Tools
+Enchantability: 20
 ### Amethyst Sword
 ![](https://i.imgur.com/pghg3Sx.png)
 * Damage: 6
