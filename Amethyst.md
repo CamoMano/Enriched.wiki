@@ -58,7 +58,7 @@ Amethyst Ore is a rare ore found in The Overworld on layers 0-32. Amethyst Ore i
 * Durability: 650
 
 # Items
-### Ruby
+### Amethyst
 
 ### Amethyst Block
 ![](https://i.imgur.com/rFl33m7.png)
