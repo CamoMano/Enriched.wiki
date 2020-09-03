@@ -1,4 +1,5 @@
 # Armor
+Enchantability: 9
 ### Steel Helmet
 ![](https://i.imgur.com/u8H8jIw.png)
 * Armor Rating: 3
@@ -24,6 +25,7 @@
 * Durability: 325
 
 # Tools
+Enchantability: 9
 ### Steel Sword
 ![](https://i.imgur.com/pA80Ljn.png)
 * Damage: 7
