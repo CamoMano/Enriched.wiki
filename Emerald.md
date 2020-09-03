@@ -1,4 +1,5 @@
 # Armor
+Enchantability: 25
 ### Emerald Helmet
 ![](https://i.imgur.com/6HMekhR.png)
 * Armor Rating: 2
@@ -24,6 +25,7 @@
 * Durability: 286
 
 # Tools
+Enchantability: 25
 ### Emerald Sword
 ![](https://i.imgur.com/uZl0Woj.png)
 * Damage: 6.5
