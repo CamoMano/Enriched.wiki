@@ -1,4 +1,5 @@
 # Armor
+Enchantability: 9
 ### Obsidian Helmet
 ![](https://i.imgur.com/wFMCmhi.png)
 * Armor Rating: 3
@@ -24,6 +25,7 @@
 * Durability: 455
 
 # Tools
+Enchantability: 9
 ### Obsidian Sword
 ![](https://i.imgur.com/GiE6im1.png)
 * Damage: 7
