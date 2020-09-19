@@ -26,4 +26,4 @@
 * ![](https://imgur.com/Zd2sACi.png) [Berry Juice](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Food#berry-juice)
 
 # Mob Drops
-* ![](https://i.imgur.com/qPHDDIx.png) [Honey Ball](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Food#beef-stew)
+* ![](https://i.imgur.com/qPHDDIx.png) [Honey Ball](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Mob-Drops#honey-ball)
