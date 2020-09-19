@@ -2,5 +2,6 @@
 * [Items](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Items)
 * [Blocks](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Blocks)
 * [World Generation](https://github.com/CamoMano/Vanilla-Enhanced/wiki/World-Generation)
+* [Entities](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Entities)
 * [Uncrafting](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Uncrafting)
 * [New Recipes](https://github.com/CamoMano/Vanilla-Enhanced/wiki/New-Recipes)
