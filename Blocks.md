@@ -18,6 +18,9 @@
 * Polished Marble Slab
 * Polished Marble Stairs
 
+### ![](https://raw.githubusercontent.com/CamoMano/Vanilla-Enhanced/master/src/main/resources/assets/vanillaenhanced/textures/block/mud.png) Mud
+
+
 
 # Blocks
 * ![](https://i.imgur.com/0eLQkka.png) [Obsidian Alloy Block](https://github.com/CamoMano/Vanilla-Enhanced/wiki/Obsidian-Alloy#obsidian-alloy-block)
