@@ -57,8 +57,11 @@ Enchantability: 9
 * Durability: 850
 
 # Items
+### Steel Dust
+![](https://i.vgy.me/LBD7zK.png)
+
 ### Steel Ingot - Blast Furnace
-![Blast Furnace](https://i.imgur.com/hLnfexD.png)
+![Blast Furnace](https://i.vgy.me/pxjdgt.png)
 
 ### Steel Block
 ![](https://i.imgur.com/5Oz4qel.png)
