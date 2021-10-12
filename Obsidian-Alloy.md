@@ -57,7 +57,9 @@ Enchantability: 9
 * Durability: 1820
 
 # Items
+### Obsidian Alloy Dust
+![](https://i.vgy.me/LZCoQ7.png)
 ### Obsidian Alloy Ingot
-![](https://i.imgur.com/Ke2T3Z0.png)
+![](https://i.vgy.me/gcZ1IK.png)
 ### Obsidian Alloy Block
 ![](https://i.imgur.com/VLfLQvZ.png)
