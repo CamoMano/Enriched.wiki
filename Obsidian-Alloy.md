@@ -1,3 +1,5 @@
+Tools and armor made of this material provide stats close to diamond, just with significantly more durability.
+
 # Armor
 Enchantability: 9
 ### Obsidian Helmet
@@ -14,7 +16,7 @@ Enchantability: 9
 
 ### Obsidian Leggings
 ![](https://i.imgur.com/bk3Tbtw.png)
-* Armor Rating: 7
+* Armor Rating: 6
 * Armor toughness: 2
 * Durability: 525
 
@@ -28,32 +30,37 @@ Enchantability: 9
 Enchantability: 9
 ### Obsidian Sword
 ![](https://i.imgur.com/GiE6im1.png)
-* Damage: 7
+* Damage: 6.5
 * Speed: 1.6
+* Mining Speed: 7
 * Durability: 1820
 
 ### Obsidian Pickaxe
 ![](https://i.imgur.com/jPBUsdv.png)
-* Damage: 5
+* Damage: 4.5
 * Speed: 1.2
+* Mining Speed: 7
 * Durability: 1820
 
 ### Obsidian Axe
 ![](https://i.imgur.com/WNCE4jk.png)
-* Damage: 9
+* Damage: 8.5
 * Speed: 1
+* Mining Speed: 7
 * Durability: 1820
 
 ### Obsidian Shovel
 ![](https://i.imgur.com/7ba7cmL.png)
-* Damage: 5
+* Damage: 4.5
 * Speed: 1
+* Mining Speed: 7
 * Durability: 1820
 
 ### Obsidian Hoe
 ![](https://i.imgur.com/lZydFjK.png)
-* Damage: 2
+* Damage: 1.5
 * Speed: 4
+* Mining Speed: 7
 * Durability: 1820
 
 # Items
