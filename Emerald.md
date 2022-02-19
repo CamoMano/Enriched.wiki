@@ -1,3 +1,5 @@
+Tools and armor made with this material have a higher Enchantability.
+
 # Armor
 Enchantability: 25
 ### Emerald Helmet
@@ -30,28 +32,33 @@ Enchantability: 25
 ![](https://i.imgur.com/uZl0Woj.png)
 * Damage: 6
 * Speed: 1.6
+* Mining Speed: 7.5
 * Durability: 650
 
 ### Emerald Pickaxe
 ![](https://i.imgur.com/JyMRieu.png)
 * Damage: 4
 * Speed: 1.2
+* Mining Speed: 7.5
 * Durability: 650
 
 ### Emerald Axe
 ![](https://i.imgur.com/wnAb4x5.png)
 * Damage: 8
 * Speed: 1
+* Mining Speed: 7.5
 * Durability: 650
 
 ### Emerald Shovel
 ![](https://i.imgur.com/5YJEEOv.png)
 * Damage: 4
 * Speed: 1
+* Mining Speed: 7.5
 * Durability: 650
 
 ### Emerald Hoe
 ![](https://i.imgur.com/VmdW3we.png)
 * Damage: 1
 * Speed: 4
+* Mining Speed: 7.5
 * Durability: 650
