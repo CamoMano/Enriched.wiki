@@ -30,30 +30,35 @@ Enchantability: 9
 ![](https://i.imgur.com/pA80Ljn.png)
 * Damage: 7
 * Speed: 1.6
+* Mining Speed: 6
 * Durability: 850
 
 ### Steel Pickaxe
 ![](https://i.imgur.com/tladxcp.png)
 * Damage: 5
 * Speed: 1.2
+* Mining Speed: 6
 * Durability: 850
 
 ### Steel Axe
 ![](https://i.imgur.com/3b9G5Lv.png)
 * Damage: 9
 * Speed: 1
+* Mining Speed: 6
 * Durability: 850
 
 ### Steel Shovel
 ![](https://i.imgur.com/S8jd4uQ.png)
 * Damage: 5
 * Speed: 1
+* Mining Speed: 6
 * Durability: 850
 
 ### Steel Hoe
 ![](https://i.imgur.com/8hiUcXe.png)
 * Damage: 2
 * Speed: 4
+* Mining Speed: 6
 * Durability: 850
 
 # Items
