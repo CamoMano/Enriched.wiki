@@ -1,6 +1,8 @@
 # Ore
 Tanzanite Ore is a rare ore found in The Overworld on layers 0-32. Tanzanite Ore is significantly more common in Jungle biomes. Tools and armor made of this material have more durability than the other gems. This was called Amethyst prior to 1.17. 
 
+As of 1.20, Tanzanite Ore is now found between layers -64-38 and is still more common in Jungle biomes.
+
 # Armor
 Enchantability: 20
 ### Tanzanite Helmet
