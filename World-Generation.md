@@ -1,7 +1,7 @@
 # Ores
 * ![](https://imgur.com/ivLIu7K.png) [Ruby Ore](https://github.com/CamoMano/Enriched/wiki/Ruby#ore)
 * ![](https://imgur.com/0hQb2GV.png) [Sapphire Ore](https://github.com/CamoMano/Enriched/wiki/Sapphire#ore)
-* ![](https://i.imgur.com/LkWI16W.png) [Amethyst Ore](https://github.com/CamoMano/Enriched/wiki/Amethyst#ore)
+* ![](https://i.imgur.com/LkWI16W.png) [Tanzanite Ore](https://github.com/CamoMano/Enriched/wiki/Tanzanite#ore)
 
 # Trees
 * ![](https://i.imgur.com/juPAD9J.png) [Redwood Trees](https://github.com/CamoMano/Enriched/wiki/Redwood)
