@@ -1,7 +1,7 @@
 # Ore
 Ruby Ore is a rare ore found in The Overworld on layers 0-32. Ruby Ore is significantly more common in Desert biomes. Tools made with this material do more damage, while armor provides more toughness.
 
-As of 1.20, Ruby Ore is now more common in Badlands and Savanna biomes and can be found between layers -64-38.
+As of 1.20, Ruby Ore is now more common in Desert biomes and can be found between layers -64-38.
 
 # Armor
 Enchantability: 20
